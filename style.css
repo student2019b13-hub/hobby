@@ -1,0 +1,22 @@
+body {
+font-family: 'Roboto', sans-serif;
+  margin: 0;
+  pading: 20px;
+background-color: #0A1F12;
+color: #50;  
+}
+h1{
+  color: #2ECC71;
+  text-align: center;
+  margin-botton: 20px;
+  }
+h2{
+  color: #2ECC71;
+  border-bottom: 2px solid
+  pading
+}
+p{
+  color: #2ECC71;
+}
+li{color: #2ECC71;
+  }
